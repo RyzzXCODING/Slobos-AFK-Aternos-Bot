@@ -38,8 +38,8 @@
     {"username": "YOYOY30", "password": "chalol78", "type": "offline"}
   ],
   "server": {
-    "host": "play.amagirientertainment.my.id",
-    "port": 25565,
+    "host": "157.90.205.61",
+    "port": 21677,
     "version": "",
     "try-creative": false
   },
