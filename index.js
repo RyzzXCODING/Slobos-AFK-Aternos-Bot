@@ -2074,7 +2074,7 @@ addLog("=".repeat(50));
 
 // Stagger bot starts to avoid connection throttling
 bots.forEach((inst, index) => {
-  const delay = index * 3000 + Math.floor(Math.random() * 2000); // 3-5s between each
+  const delay = index * 10000 + Math.floor(Math.random() * 5000); // 10-15s between each
   setTimeout(() => {
     if (inst.running) {
       createBotInstance(inst);
